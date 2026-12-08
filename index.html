@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guard326 — My games</title>
+  <meta name="description" content="Guard326 — My games: MiniStrike & NeonBay">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #f0f0f0;
+      padding: 20px;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 520px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      padding: 48px 40px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      background: linear-gradient(90deg, #a78bfa, #60a5fa, #34d399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      color: #a0aec0;
+      margin-bottom: 40px;
+      letter-spacing: 0.5px;
+    }
+
+    .games {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .game-link {
+      display: block;
+      padding: 18px 28px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 1.15rem;
+      font-weight: 500;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .game-link:hover {
+      background: rgba(167, 139, 250, 0.2);
+      border-color: rgba(167, 139, 250, 0.5);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(167, 139, 250, 0.25);
+      color: #fff;
+    }
+
+    .game-link span {
+      display: block;
+      font-size: 0.85rem;
+      color: #94a3b8;
+      margin-top: 4px;
+      font-weight: 400;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+
+    .footer a {
+      color: #94a3b8;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      color: #a78bfa;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 36px 24px;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Guard326</h1>
+    <p class="subtitle">My games ^-^</p>
+
+    <div class="games">
+      <a class="game-link" href="https://guard326.github.io/MiniStrike" target="_blank" rel="noopener">
+        MiniStrike
+        <span>guard326.github.io/MiniStrike</span>
+      </a>
+
+      <a class="game-link" href="https://guard326.github.io/NeonBay" target="_blank" rel="noopener">
+        NeonBay
+        <span>guard326.github.io/NeonBay</span>
+      </a>
+    </div>
+
+    <div class="footer">
+      Originally from <a href="https://sites.google.com/view/guard326" target="_blank" rel="noopener">Google Sites</a>
+    </div>
+  </div>
+</body>
+</html>
