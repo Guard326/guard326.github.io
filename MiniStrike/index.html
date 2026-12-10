@@ -17211,7 +17211,7 @@ if('ontouchstart' in window||navigator.maxTouchPoints>0){
  document.body.classList.add('touch');
  document.querySelector('#menu p:nth-of-type(2)').textContent='Левый стик — движение · Свайп по экрану — прицел · Кнопки справа — огонь, прыжок, перезарядка, смена оружия, 🛒 — магазин (лучше играть горизонтально)';
  const nP={passive:false};let jid=null,jcx=0,jcy=0;const looks={};
- const btn=(id,down,up)=>{const e=$(id);
+ const btn=(id,down,up)=>{const e=$(id);if(!e)return;
   e.addEventListener('touchstart',ev=>{ev.preventDefault();ev.stopPropagation();down();},nP);
   const u=ev=>{ev.preventDefault();ev.stopPropagation();if(up)up();};
   e.addEventListener('touchend',u,nP);e.addEventListener('touchcancel',u,nP);};
@@ -17219,7 +17219,7 @@ if('ontouchstart' in window||navigator.maxTouchPoints>0){
  btn('bJump',()=>keys.Space=true,()=>keys.Space=false);
  btn('bReload',()=>reload());
  btn('bWeapon',()=>{const own=['knife'].concat(P.pistol?['pistol']:[],P.ak?['ak']:[],P.m4?['m4']:[]);if(own.length<2){toggleShop(true);return;}const nx=own[(own.indexOf(cur)+1)%own.length];sel(nx);$('bWeapon').textContent=nx==='knife'?'🔪':nx==='ak'?'AK':nx==='m4'?'M4':'🔫';});
- btn('bShop',()=>toggleShop());btn('bPlant',()=>{keys.KeyB=true;},()=>{keys.KeyB=false;});btn('bGren',()=>playerThrow());btn('bGsel',()=>{const ks=['frag','flash','smoke'];for(let i=1;i<=3;i++){const k=ks[(ks.indexOf(P.gsel)+i)%3];if(P.gr[k]||DEV.infGren[k]){P.gsel=k;break;}}});btn('bEmote',()=>playEmote());btn('pauseBtn',()=>pauseGame());btn('sndBtn',()=>toggleMute());
+ btn('bShop',()=>toggleShop());btn('bPlant',()=>{keys.KeyB=true;},()=>{keys.KeyB=false;});btn('bGren',()=>playerThrow());btn('bGsel',()=>{const ks=['frag','flash','smoke'];for(let i=1;i<=3;i++){const k=ks[(ks.indexOf(P.gsel)+i)%3];if(P.gr[k]||DEV.infGren[k]){P.gsel=k;break;}}});btn('bEmote',()=>playEmote());btn('pauseBtn',()=>pauseGame());
  btn('bDevFly',()=>{if(!DEV.ok)return;DEV.fly=!DEV.fly;updateDevHint();});
  btn('bDevDown',()=>{keys.KeyC=true;$('bDevDown').classList.add('on');},()=>{keys.KeyC=false;$('bDevDown').classList.remove('on');});
  btn('bDevInvis',()=>{if(!DEV.ok)return;DEV.invis=!DEV.invis;updateDevHint();});
